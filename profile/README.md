@@ -8,16 +8,16 @@
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/t-programas-m.svg"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/t-programas.svg" width="100%" alt="Programas ZL" /></picture>
 
-<p><a href="https://github.com/1bytelabs/zl-cut/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-cut.svg" width="340" alt="Zl Cut" /></a>
-<a href="https://github.com/1bytelabs/zl-overlay/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-overlay.svg" width="340" alt="Zl Overlay" /></a></p>
+<p><a href="https://github.com/1bytelabs/zl-cut"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-cut.svg" width="340" alt="Zl Cut" /></a>
+<a href="https://github.com/1bytelabs/zl-overlay"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-overlay.svg" width="340" alt="Zl Overlay" /></a></p>
 
-<p><a href="https://github.com/1bytelabs/zl-mixer/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-mixer.svg" width="340" alt="Zl Mixer" /></a>
-<a href="https://github.com/1bytelabs/zl-play/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-play.svg" width="340" alt="Zl Play" /></a></p>
+<p><a href="https://github.com/1bytelabs/zl-mixer"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-mixer.svg" width="340" alt="Zl Mixer" /></a>
+<a href="https://github.com/1bytelabs/zl-play"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-play.svg" width="340" alt="Zl Play" /></a></p>
 
-<p><a href="https://github.com/1bytelabs/zl-transmitter/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-transmitter.svg" width="340" alt="Zl Transmitter" /></a>
-<a href="https://github.com/1bytelabs/zl-link/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-link.svg" width="340" alt="Zl Link" /></a></p>
+<p><a href="https://github.com/1bytelabs/zl-transmitter"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-transmitter.svg" width="340" alt="Zl Transmitter" /></a>
+<a href="https://github.com/1bytelabs/zl-link"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-link.svg" width="340" alt="Zl Link" /></a></p>
 
-<p><a href="https://github.com/1bytelabs/zl-keys/releases/latest"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-keys.svg" width="340" alt="Zl Keys" /></a>
+<p><a href="https://github.com/1bytelabs/zl-keys"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/zl-keys.svg" width="340" alt="Zl Keys" /></a>
 <a href="https://livepix.gg/1bytelabs"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/apoiar.svg" width="340" alt="Apoiar" /></a></p>
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/t-plugins-m.svg"><img src="https://raw.githubusercontent.com/1bytelabs/.github/main/profile/assets-d/t-plugins.svg" width="100%" alt="Plugins" /></picture>
